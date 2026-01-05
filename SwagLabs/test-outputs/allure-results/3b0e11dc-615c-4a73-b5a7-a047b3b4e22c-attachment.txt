@@ -1,0 +1,125 @@
+[DEBUG] - [11-12-2025 19:28:01] [main] [org.testng.TestNG] - suiteXmlPath: "C:\Users\Leno007\Desktop\SwagLabs\SwagLabs\src\test\resources\NegativeSuite.xml"
+[INFO] - [11-12-2025 19:28:01] [main] [org.testng.internal.Utils] - [XmlSuite] [WARN] 'parallel' value 'false' is no longer valid, defaulting to 'none'.
+[INFO] - [11-12-2025 19:28:02] [main] [org.testng.internal.Utils] - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+[INFO] - [11-12-2025 19:28:02] [main] [org.testng.internal.Utils] - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+[INFO] - [11-12-2025 19:28:02] [main] [org.testng.internal.Utils] - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[INFO] - [11-12-2025 19:28:02] [main] [org.testng.internal.Utils] - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[INFO] - [11-12-2025 19:28:02] [main] [org.testng.internal.Utils] - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[INFO] - [11-12-2025 19:28:02] [main] [org.testng.internal.Utils] - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[INFO] - [11-12-2025 19:28:02] [main] [org.testng.internal.Utils] - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[INFO] - [11-12-2025 19:28:02] [main] [org.testng.internal.Utils] - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[INFO] - [11-12-2025 19:28:02] [main] [org.testng.internal.Utils] - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[INFO] - [11-12-2025 19:28:02] [main] [org.testng.internal.Utils] - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[INFO] - [11-12-2025 19:28:02] [main] [org.testng.internal.Utils] - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 3 ms.
+[INFO] - [11-12-2025 19:28:02] [main] [org.testng.internal.Utils] - [Utils] MethodGroupsHelper.sortMethods() took 14 ms.
+[INFO] - [11-12-2025 19:28:02] [main] [org.testng.internal.Utils] - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[INFO] - [11-12-2025 19:28:02] [main] [org.testng.internal.Utils] - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[INFO] - [11-12-2025 19:28:02] [main] [org.testng.internal.Utils] - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[INFO] - [11-12-2025 19:28:02] [main] [org.testng.internal.Utils] - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[INFO] - [11-12-2025 19:28:02] [main] [org.testng.internal.Utils] - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[INFO] - [11-12-2025 19:28:02] [main] [org.testng.internal.Utils] - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[INFO] - [11-12-2025 19:28:02] [main] [org.testng.internal.Utils] - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[INFO] - [11-12-2025 19:28:02] [main] [org.testng.internal.Utils] - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[INFO] - [11-12-2025 19:28:02] [main] [org.testng.internal.Utils] - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[INFO] - [11-12-2025 19:28:02] [main] [org.testng.internal.Utils] - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[INFO] - [11-12-2025 19:28:02] [main] [org.testng.internal.Utils] - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[INFO] - [11-12-2025 19:28:02] [main] [org.testng.internal.Utils] - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[INFO] - [11-12-2025 19:28:02] [main] [org.testng.internal.Utils] - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[INFO] - [11-12-2025 19:28:02] [main] [org.testng.internal.Utils] - [Utils] MethodGroupsHelper.sortMethods() took 7 ms.
+[INFO] - [11-12-2025 19:28:02] [main] [org.testng.internal.Utils] - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[INFO] - [11-12-2025 19:28:02] [main] [org.testng.internal.Utils] - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[INFO] - [11-12-2025 19:28:02] [main] [org.testng.internal.Utils] - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[INFO] - [11-12-2025 19:28:02] [main] [org.testng.internal.Utils] - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[INFO] - [11-12-2025 19:28:02] [main] [com.swaglab.listeners.TestNGListener] - Test Execution started
+[INFO] - [11-12-2025 19:28:02] [main] [com.swaglab.utils.PropertiesUtils] - Loading Properties File Data
+[INFO] - [11-12-2025 19:28:02] [main] [com.swaglab.utils.FilesUtil] - Directory already exists: test-outputs\allure-results
+[INFO] - [11-12-2025 19:28:02] [main] [com.swaglab.utils.FilesUtil] - Directory already exists: test-outputs\Logs
+[INFO] - [11-12-2025 19:28:02] [main] [com.swaglab.utils.FilesUtil] - Directory created: test-outputs\screenshots
+[INFO] - [11-12-2025 19:28:02] [main] [org.testng.internal.Utils] - [TestNG] Running:
+  C:\Users\Leno007\Desktop\SwagLabs\SwagLabs\src\test\resources\NegativeSuite.xml
+
+[INFO] - [11-12-2025 19:28:02] [main] [org.testng.internal.Utils] - [Utils] DynamicGraphHelper.createDynamicGraph() took 8 ms.
+[INFO] - [11-12-2025 19:28:02] [main] [com.swaglab.utils.PropertiesUtils] - Loading Properties File Data
+[INFO] - [11-12-2025 19:28:05] [main] [com.swaglab.driver.DriverManager] - Driver created on:  firefox
+[INFO] - [11-12-2025 19:28:06] [main] [com.swaglab.utils.BrowserActions] - Navigate to URL: https://www.saucedemo.com/
+[DEBUG] - [11-12-2025 19:28:06] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['login-credentials']['username']
+[INFO] - [11-12-2025 19:28:06] [main] [com.swaglab.utils.JsonUtil] - Json path: 'login-credentials.username' in the json file: 'test-data' has value: 'standard_user'
+[INFO] - [11-12-2025 19:28:06] [main] [com.swaglab.utils.ElementActions] - Finding element: By.id: user-name
+[INFO] - [11-12-2025 19:28:06] [main] [com.swaglab.utils.ElementActions] - Finding element: By.id: user-name
+[INFO] - [11-12-2025 19:28:06] [main] [com.swaglab.utils.ElementActions] - Data entered: standard_user in the field:  By.id: user-name
+[DEBUG] - [11-12-2025 19:28:06] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['login-credentials']['password']
+[INFO] - [11-12-2025 19:28:06] [main] [com.swaglab.utils.JsonUtil] - Json path: 'login-credentials.password' in the json file: 'test-data' has value: 'secret_sauce'
+[INFO] - [11-12-2025 19:28:06] [main] [com.swaglab.utils.ElementActions] - Finding element: By.id: password
+[INFO] - [11-12-2025 19:28:07] [main] [com.swaglab.utils.ElementActions] - Finding element: By.id: password
+[INFO] - [11-12-2025 19:28:07] [main] [com.swaglab.utils.ElementActions] - Data entered: secret_sauce in the field:  By.id: password
+[INFO] - [11-12-2025 19:28:07] [main] [com.swaglab.utils.ElementActions] - Finding element: By.id: login-button
+[INFO] - [11-12-2025 19:28:07] [main] [com.swaglab.utils.ElementActions] - Clicked on the element: By.id: login-button
+[INFO] - [11-12-2025 19:28:07] [main] [com.swaglab.utils.ElementActions] - Finding element: By.cssSelector: [data-test='shopping-cart-link']
+[INFO] - [11-12-2025 19:28:07] [main] [com.swaglab.utils.ElementActions] - Clicked on the element: By.cssSelector: [data-test='shopping-cart-link']
+[INFO] - [11-12-2025 19:28:07] [main] [com.swaglab.utils.ElementActions] - Finding element: By.cssSelector: .checkout_button
+[INFO] - [11-12-2025 19:28:07] [main] [com.swaglab.utils.ElementActions] - Clicked on the element: By.cssSelector: .checkout_button
+[DEBUG] - [11-12-2025 19:28:07] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['information-form']['firstName']
+[INFO] - [11-12-2025 19:28:07] [main] [com.swaglab.utils.JsonUtil] - Json path: 'information-form.firstName' in the json file: 'test-data' has value: 'testFirst_'
+[DEBUG] - [11-12-2025 19:28:07] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['information-form']['lastName']
+[INFO] - [11-12-2025 19:28:07] [main] [com.swaglab.utils.JsonUtil] - Json path: 'information-form.lastName' in the json file: 'test-data' has value: 'testSecond_'
+[INFO] - [11-12-2025 19:28:07] [main] [com.swaglab.utils.ElementActions] - Finding element: By.id: first-name
+[INFO] - [11-12-2025 19:28:07] [main] [com.swaglab.utils.ElementActions] - Finding element: By.id: first-name
+[INFO] - [11-12-2025 19:28:07] [main] [com.swaglab.utils.ElementActions] - Data entered: testFirst_ in the field:  By.id: first-name
+[INFO] - [11-12-2025 19:28:07] [main] [com.swaglab.utils.ElementActions] - Finding element: By.id: last-name
+[INFO] - [11-12-2025 19:28:07] [main] [com.swaglab.utils.ElementActions] - Finding element: By.id: last-name
+[INFO] - [11-12-2025 19:28:07] [main] [com.swaglab.utils.ElementActions] - Data entered: testSecond_ in the field:  By.id: last-name
+[INFO] - [11-12-2025 19:28:07] [main] [com.swaglab.utils.ElementActions] - Finding element: By.id: postal-code
+[INFO] - [11-12-2025 19:28:07] [main] [com.swaglab.utils.ElementActions] - Finding element: By.id: postal-code
+[INFO] - [11-12-2025 19:28:07] [main] [com.swaglab.utils.ElementActions] - Data entered:  in the field:  By.id: postal-code
+[INFO] - [11-12-2025 19:28:07] [main] [com.swaglab.pages.InformationPage] - Filled information form with First Name: testFirst_ , Last Name: testSecond_ , Postal Code: 
+[INFO] - [11-12-2025 19:28:07] [main] [com.swaglab.utils.ElementActions] - Finding element: By.id: continue
+[INFO] - [11-12-2025 19:28:07] [main] [com.swaglab.utils.ElementActions] - Clicked on the element: By.id: continue
+[INFO] - [11-12-2025 19:28:07] [main] [com.swaglab.pages.InformationPage] - Clicked continue button on information page
+[INFO] - [11-12-2025 19:28:07] [main] [com.swaglab.utils.ElementActions] - Finding element: By.cssSelector: [data-test='error']
+[INFO] - [11-12-2025 19:28:07] [main] [com.swaglab.utils.ElementActions] - Getting text from the element: By.cssSelector: [data-test='error']
+[INFO] - [11-12-2025 19:28:07] [main] [com.swaglab.utils.ElementActions] - Finding element: By.cssSelector: [data-test='error']
+[INFO] - [11-12-2025 19:28:07] [main] [com.swaglab.pages.InformationPage] - Asserted empty Zip Code field error message on information page
+[INFO] - [11-12-2025 19:28:07] [main] [com.swaglab.utils.CustomSoftAssertion] - All soft assertions passed.
+[INFO] - [11-12-2025 19:28:07] [main] [com.swaglab.utils.AllureUtil] - Logs attached to Allure report
+[INFO] - [11-12-2025 19:28:07] [main] [com.swaglab.listeners.TestNGListener] - Test case finishCheckoutWithEmptyEmptyZipCode Passed
+[INFO] - [11-12-2025 19:28:08] [main] [com.swaglab.utils.PropertiesUtils] - Loading Properties File Data
+[INFO] - [11-12-2025 19:28:11] [main] [com.swaglab.driver.DriverManager] - Driver created on:  firefox
+[INFO] - [11-12-2025 19:28:11] [main] [com.swaglab.utils.BrowserActions] - Navigate to URL: https://www.saucedemo.com/
+[DEBUG] - [11-12-2025 19:28:11] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['invalid-login']['username']
+[INFO] - [11-12-2025 19:28:11] [main] [com.swaglab.utils.JsonUtil] - Json path: 'invalid-login.username' in the json file: 'test-data' has value: 'invalid_user'
+[INFO] - [11-12-2025 19:28:11] [main] [com.swaglab.utils.ElementActions] - Finding element: By.id: user-name
+[INFO] - [11-12-2025 19:28:11] [main] [com.swaglab.utils.ElementActions] - Finding element: By.id: user-name
+[INFO] - [11-12-2025 19:28:12] [main] [com.swaglab.utils.ElementActions] - Data entered: invalid_user in the field:  By.id: user-name
+[DEBUG] - [11-12-2025 19:28:12] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['login-credentials']['password']
+[INFO] - [11-12-2025 19:28:12] [main] [com.swaglab.utils.JsonUtil] - Json path: 'login-credentials.password' in the json file: 'test-data' has value: 'secret_sauce'
+[INFO] - [11-12-2025 19:28:12] [main] [com.swaglab.utils.ElementActions] - Finding element: By.id: password
+[INFO] - [11-12-2025 19:28:12] [main] [com.swaglab.utils.ElementActions] - Finding element: By.id: password
+[INFO] - [11-12-2025 19:28:12] [main] [com.swaglab.utils.ElementActions] - Data entered: secret_sauce in the field:  By.id: password
+[INFO] - [11-12-2025 19:28:12] [main] [com.swaglab.utils.ElementActions] - Finding element: By.id: login-button
+[INFO] - [11-12-2025 19:28:12] [main] [com.swaglab.utils.ElementActions] - Clicked on the element: By.id: login-button
+[INFO] - [11-12-2025 19:28:12] [main] [com.swaglab.utils.ElementActions] - Finding element: By.cssSelector: [data-test='error']
+[INFO] - [11-12-2025 19:28:12] [main] [com.swaglab.utils.ElementActions] - Getting text from the element: By.cssSelector: [data-test='error']
+[INFO] - [11-12-2025 19:28:12] [main] [com.swaglab.utils.ElementActions] - Finding element: By.cssSelector: [data-test='error']
+[INFO] - [11-12-2025 19:28:12] [main] [com.swaglab.utils.CustomSoftAssertion] - All soft assertions passed.
+[INFO] - [11-12-2025 19:28:12] [main] [com.swaglab.utils.AllureUtil] - Logs attached to Allure report
+[INFO] - [11-12-2025 19:28:12] [main] [com.swaglab.listeners.TestNGListener] - Test case loginWithInvalidUsername Passed
+[INFO] - [11-12-2025 19:28:13] [main] [com.swaglab.utils.PropertiesUtils] - Loading Properties File Data
+[INFO] - [11-12-2025 19:28:15] [main] [com.swaglab.driver.DriverManager] - Driver created on:  firefox
+[INFO] - [11-12-2025 19:28:16] [main] [com.swaglab.utils.BrowserActions] - Navigate to URL: https://www.saucedemo.com/
+[INFO] - [11-12-2025 19:28:16] [main] [com.swaglab.utils.BrowserActions] - Refreshing page
+[DEBUG] - [11-12-2025 19:28:17] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['login-credentials']['username']
+[INFO] - [11-12-2025 19:28:17] [main] [com.swaglab.utils.JsonUtil] - Json path: 'login-credentials.username' in the json file: 'test-data' has value: 'standard_user'
+[INFO] - [11-12-2025 19:28:17] [main] [com.swaglab.utils.ElementActions] - Finding element: By.id: user-name
+[INFO] - [11-12-2025 19:28:17] [main] [com.swaglab.utils.ElementActions] - Finding element: By.id: user-name
+[INFO] - [11-12-2025 19:28:17] [main] [com.swaglab.utils.ElementActions] - Data entered: standard_user in the field:  By.id: user-name
+[DEBUG] - [11-12-2025 19:28:17] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['invalid-login']['password']
+[INFO] - [11-12-2025 19:28:17] [main] [com.swaglab.utils.JsonUtil] - Json path: 'invalid-login.password' in the json file: 'test-data' has value: 'wrong_password'
+[INFO] - [11-12-2025 19:28:17] [main] [com.swaglab.utils.ElementActions] - Finding element: By.id: password
+[INFO] - [11-12-2025 19:28:17] [main] [com.swaglab.utils.ElementActions] - Finding element: By.id: password
+[INFO] - [11-12-2025 19:28:17] [main] [com.swaglab.utils.ElementActions] - Data entered: wrong_password in the field:  By.id: password
+[INFO] - [11-12-2025 19:28:17] [main] [com.swaglab.utils.ElementActions] - Finding element: By.id: login-button
+[INFO] - [11-12-2025 19:28:17] [main] [com.swaglab.utils.ElementActions] - Clicked on the element: By.id: login-button
+[INFO] - [11-12-2025 19:28:17] [main] [com.swaglab.utils.ElementActions] - Finding element: By.cssSelector: [data-test='error']
+[INFO] - [11-12-2025 19:28:17] [main] [com.swaglab.utils.ElementActions] - Getting text from the element: By.cssSelector: [data-test='error']
+[INFO] - [11-12-2025 19:28:17] [main] [com.swaglab.utils.ElementActions] - Finding element: By.cssSelector: [data-test='error']
+[INFO] - [11-12-2025 19:28:17] [main] [com.swaglab.utils.CustomSoftAssertion] - All soft assertions passed.
